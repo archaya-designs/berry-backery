@@ -1,5 +1,3 @@
-# berry-backery
-A premium bakery landing page concept featuring handcrafted pies and a warm, vintage-inspired visual style.
 # Berry Bakery
 
 A warm and inviting bakery website concept focused on handcrafted pies, fresh ingredients, and a cozy visual identity.
